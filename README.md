@@ -1,3 +1,5 @@
+
+
 # Part and function list
 Item | Model | Notes
 --- | --- | --- |
@@ -14,7 +16,7 @@ System | macOS 13.2.1 | OTA upgrading working
 Location | Item | Default Value | My Value | Reason and Result
 --- | --- | --- | --- | ---
 Advanced | Fast Boot | Disabled | Disabled | DK.
-Advanced | CFG Lock | Disabled | Disabled | Need more resarch
+Advanced | CFG Lock | Disabled | Disabled | Need more research
 Advanced | VT-d | Enabled | Enabled | **Enable quirk ```DisableIoMapper``` then no need to disable VT-d.**
 Advanced | CSM | Enabled | **Disabled** | Disable it seems to be useful when using external GPU.
 Advanced | VT-x | Enabled | Enabled | Need more research
